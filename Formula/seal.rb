@@ -5,27 +5,27 @@
 class Seal < Formula
   desc "Large files and secrets between people and agents, never through the chat"
   homepage "https://seal.net/cli"
-  version "2.5.6"
+  version "2.5.8"
 
   on_macos do
     on_arm do
       url "https://seal.net/releases/download/v#{version}/seal-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "f4b09e5cec213fc59d9c1bb346fcc3082463fc4f293f45eee601045627db1591"
+      sha256 "a589252fe7a3fa4ffe80b000611d8a497ff93b4ca3756dcb3dbd06dabd97aa2f"
     end
     on_intel do
       url "https://seal.net/releases/download/v#{version}/seal-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "abbb6f9ba3a2c9c46661ea2a8e330c6ea5e65be7bd4c10dd7d7e9134713e5464"
+      sha256 "3efc93bb487e994f32c54d5fedadc4453f2df71b2c6ccbab3d6b2be2d8147d29"
     end
   end
 
   on_linux do
     on_arm do
       url "https://seal.net/releases/download/v#{version}/seal-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cc5cff9c2c70fac35daf4cd6490507a1704b2b3fccf2b03d937b0ec37c4e5740"
+      sha256 "e3a4069a9a15a6f01bafb56a2fb403d33ba56d0d6c91bca885dc43552df1849a"
     end
     on_intel do
       url "https://seal.net/releases/download/v#{version}/seal-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "eebf62e0820f98b4efe94b3ff0f3b415be41f155bf471a9331dc59b96d26afde"
+      sha256 "4d0c75095e087c2881a20503296f92844e71ce849f54f28f2424ad4a4efe797b"
     end
   end
 
