@@ -1,31 +1,31 @@
 # The tap `seal-hq/tap` (repository seal-hq/homebrew-tap) is this
 # directory. The archives are the ones install.sh fetches from seal.net
-# (dev_runbook.md §6); the release writes each one's sha256 here from the
-# SHA256SUMS published beside them.
+# (dev_runbook.md §6); the release writes each one's checksum here, in the
+# hash Homebrew asks for, from the archives it publishes.
 class Seal < Formula
   desc "Large files and secrets between people and agents, never through the chat"
   homepage "https://seal.net/cli"
-  version "3.0.4"
+  version "4.0.1"
 
   on_macos do
     on_arm do
       url "https://seal.net/releases/download/v#{version}/seal-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "2d7492f88c7d9f5824ceac781317f3616c04c7a268d488ee43fbcaf4cc7ad8ce"
+      sha256 "717d50bb4ac312caa58df2f41fe6cf5dfd4e2a098507bdd7a7e7a1efa9b12612"
     end
     on_intel do
       url "https://seal.net/releases/download/v#{version}/seal-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "9582875382d05e1b31316e1d3d5adf1e87d21f86d80243e68b4e3e3342435e25"
+      sha256 "5c2516d20d7e26db3b436ef3e13660e848b0a75319d1604900244e4cc431cab3"
     end
   end
 
   on_linux do
     on_arm do
       url "https://seal.net/releases/download/v#{version}/seal-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0ef8af74ac2b8fa6879f75ad0c4a1f405b091145f67607411a2e588d591d7f7a"
+      sha256 "2f8d2d246c54f8ca26df669950e93f329008a5a6d1d64cd1f8bb28e3131a5303"
     end
     on_intel do
       url "https://seal.net/releases/download/v#{version}/seal-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d1c2dcb8b12beaed231edf17c662a269500fba73aabe473116aac1c7b33602a0"
+      sha256 "70838fcac6d818e00953385d42ea19fee4245745e1e675d0708b37b467919004"
     end
   end
 
